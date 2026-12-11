@@ -42,31 +42,48 @@ Ambitious Unity Developer with 2 years of experience, specializing in C# program
 
 ## Experience
 
-### Unity Developer, Patternmasters
+### Unity Developer, Happy Faces Games
 
-**May 2024 — June 2026**
-
+**Mar 2026 — Jun 2026**
 **Tabletop game Ludo for mobile platforms:**
 
-- Built a reusable interface constructor to accelerate creation and layout of similar pop-ups
-- Implemented player level progression logic and integrated it into core gameplay systems
-- Worked with Figma to translate UI layouts and design specifications into Unity interfaces
-- Implemented REST API and Firebase Cloud Functions on the server side for game features and services
-- Applied AI-assisted development tools (Cursor) to streamline implementation and iteration cycles
+• Built a reusable UI constructor that removed manual labour of developing layouts of new pop ups
+• Implemented player level progression logic and integrated it into backend gameplay systems
+• Worked with Figma to translate UI layouts and design specifications into Unity interfaces
+• Implemented REST API and Firebase Cloud Functions on the server side for game features and services
+• Applied AI-assisted development tools (Cursor) to fasten implementation and iteration cycles by ~30%
 
+### Unity Developer, Patternmasters
+
+**May 2024 — Feb 2026**
 **Midcore auto-battler "Mech Heroes":**
 
-- Developed and maintained core gameplay features on client and server side
-- Implemented new characters, including ability logic, model integration, and visual effects in Unity
-- Created, integrated, and polished UI screens and elements in Unity for multiple platform targets
-- Integrated platform APIs and SDKs for web builds
-- Developed interaction logic between Unity client code and third-party JavaScript APIs via JsLib for WebGL builds
-- Implemented in-game purchase flows
-- Configured TeamCity build pipelines, including environment-specific domain substitution
-- Created client-side code validators using reflection to enforce consistency and improve code quality
-- Optimized SQL queries to improve request performance
-- Diagnosed and fixed bugs in both client and server components across the project
-- Performed code reviews
+• Developed and maintained core gameplay features on client and server side
+• Implemented new characters, including ability logic, model integration and visual effects in Unity
+• Created, integrated, and polished UI screens and elements in Unity for multiple platform targets
+• Introduced reflection-based validators that reduced runtime errors
+• Integrated platform APIs and SDKs for web builds
+• Developed interaction logic between Unity client code and third-party JavaScript APIs via JsLib for WebGL builds
+• Implemented in-game purchase flows
+• Configured TeamCity build pipelines, including environment-specific domain substitution
+• Optimized SQL queries to improve request performance
+
+### Unreal Engine Developer, Portfolio projects
+
+**Sep 2024 — Jun 2025**
+
+**"Project V" — turn-based strategy (itch.io/tenzy21/project-v)**
+• Developed enemy AI combining Utility AI and Behavior Tree,
+configured EQS and NavMesh for correct character behavior and
+movement
+• Fixed bugs and refined gameplay using Blueprints
+
+**"The Ancient Fear" — reverse stealth horror (svarog00.itch.io/the-ancient-fear)**
+• Fully developed gameplay using Blueprints: player character abilities
+and progression for unlocking abilities
+• Implemented character AI using Behavior Tree• Set up visual effects with Niagara
+• Integrated animations using Locomotion
+• Built UI layouts with UMG
 
 ---
 
